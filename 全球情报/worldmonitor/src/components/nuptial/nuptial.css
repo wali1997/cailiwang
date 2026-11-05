@@ -1,0 +1,479 @@
+/* Nuptial variant panels — scoped to .np-* so nothing leaks into the shared
+   dashboard surfaces. Colours come from the theme variables; the only fixed
+   hues are the EA006 institutional palette, which must match the map points. */
+
+.np-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px 12px 12px;
+  font-size: 12px;
+  color: var(--text, #e6e8ec);
+}
+
+.np-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.np-tab {
+  padding: 3px 9px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.16));
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-dim, rgba(230, 232, 236, 0.72));
+  font-size: 11px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.np-tab:hover {
+  background: var(--surface-hover, rgba(255, 255, 255, 0.06));
+}
+
+.np-tab.active {
+  background: var(--surface-active, rgba(255, 255, 255, 0.12));
+  border-color: var(--border-strong, rgba(255, 255, 255, 0.3));
+  color: var(--text, #fff);
+  font-weight: 600;
+}
+
+.np-meter {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.np-meter-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2px 8px;
+  align-items: baseline;
+}
+
+.np-meter-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.np-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+}
+
+.np-meter-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.np-meter-value {
+  font-variant-numeric: tabular-nums;
+  color: var(--text-dim, rgba(230, 232, 236, 0.72));
+  font-size: 11px;
+}
+
+.np-track {
+  grid-column: 1 / -1;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--surface-active, rgba(255, 255, 255, 0.08));
+  overflow: hidden;
+}
+
+.np-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.np-rank {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.np-rank-row {
+  display: grid;
+  grid-template-columns: 22px 1fr auto;
+  gap: 8px;
+  align-items: center;
+  padding: 3px 6px;
+  border-radius: 5px;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.np-rank-row:hover {
+  background: var(--surface-hover, rgba(255, 255, 255, 0.07));
+}
+
+.np-rank-index {
+  color: var(--text-dim, rgba(230, 232, 236, 0.6));
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+  text-align: right;
+}
+
+.np-rank-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.np-rank-value {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.np-rank-bar {
+  grid-column: 2 / -1;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--surface-active, rgba(255, 255, 255, 0.08));
+  overflow: hidden;
+}
+
+.np-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.np-tile {
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--surface, rgba(255, 255, 255, 0.04));
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.08));
+}
+
+.np-tile-label {
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-dim, rgba(230, 232, 236, 0.6));
+}
+
+.np-tile-value {
+  font-size: 17px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+}
+
+.np-tile-unit {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--text-dim, rgba(230, 232, 236, 0.6));
+  margin-left: 2px;
+}
+
+.np-chart {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.np-legend {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  color: var(--text-dim, rgba(230, 232, 236, 0.6));
+}
+
+.np-gradient {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+}
+
+.np-note {
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: var(--text-dim, rgba(230, 232, 236, 0.62));
+}
+
+.np-note strong {
+  color: var(--text, #fff);
+  font-weight: 600;
+}
+
+.np-search {
+  width: 100%;
+  padding: 5px 8px;
+  border-radius: 5px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.16));
+  background: var(--surface, rgba(255, 255, 255, 0.04));
+  color: var(--text, #fff);
+  font-size: 12px;
+}
+
+.np-search:focus {
+  outline: none;
+  border-color: var(--border-strong, rgba(255, 255, 255, 0.32));
+}
+
+.np-chip {
+  display: inline-block;
+  padding: 0 5px;
+  border-radius: 3px;
+  font-size: 10px;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.np-empty {
+  padding: 14px 4px;
+  text-align: center;
+  color: var(--text-dim, rgba(230, 232, 236, 0.6));
+}
+
+/* ---------- China governance panel ---------- */
+
+.np-tiles.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.np-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.np-chip-plain {
+  background: var(--surface-active, rgba(255, 255, 255, 0.08));
+  color: var(--text-dim, rgba(230, 232, 236, 0.72));
+}
+
+.np-chip-plain strong {
+  color: var(--text, #fff);
+  font-weight: 600;
+}
+
+.np-section-title {
+  margin-top: 2px;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-dim, rgba(230, 232, 236, 0.55));
+}
+
+/* statute */
+
+.np-statute-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 2px 0 7px;
+  border-bottom: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.08));
+}
+
+.np-statute-code {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #f59e0b;
+}
+
+.np-statute-title {
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.np-law-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.np-law {
+  padding: 0 7px;
+  border-radius: 5px;
+  background: var(--surface, rgba(255, 255, 255, 0.03));
+}
+
+.np-law summary {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 7px;
+  align-items: baseline;
+  padding: 5px 0;
+  list-style: none;
+  cursor: pointer;
+}
+
+.np-law summary::-webkit-details-marker {
+  display: none;
+}
+
+.np-law-no {
+  font-size: 10px;
+  font-weight: 600;
+  color: #f59e0b;
+}
+
+.np-law-sum {
+  font-size: 11.5px;
+  line-height: 1.4;
+}
+
+.np-law-text {
+  margin: 0 0 7px;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--text-dim, rgba(230, 232, 236, 0.74));
+}
+
+.np-upstream {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 6px 8px;
+  border-left: 2px solid rgba(148, 163, 184, 0.45);
+}
+
+.np-upstream-code {
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* exemplar cases */
+
+.np-case {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 8px 9px;
+  border-radius: 7px;
+  background: var(--surface, rgba(255, 255, 255, 0.04));
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.08));
+}
+
+.np-case-head {
+  display: flex;
+  gap: 6px;
+  align-items: baseline;
+}
+
+.np-case-id {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #f59e0b;
+}
+
+.np-case-title {
+  font-size: 11.5px;
+  line-height: 1.35;
+}
+
+.np-case-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.np-case-money {
+  display: flex;
+  gap: 6px;
+  align-items: baseline;
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.np-case-money strong {
+  margin-left: auto;
+  font-size: 14px;
+  color: #f8d59a;
+}
+
+.np-case-arrow {
+  color: var(--text-dim, rgba(230, 232, 236, 0.5));
+}
+
+/* policy timeline */
+
+.np-timeline {
+  display: flex;
+  flex-direction: column;
+}
+
+.np-tl {
+  display: grid;
+  grid-template-columns: 56px 8px 1fr;
+  gap: 7px;
+  align-items: start;
+  padding: 5px 0;
+}
+
+.np-tl + .np-tl {
+  border-top: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.06));
+}
+
+.np-tl-date {
+  padding-top: 1px;
+  font-size: 10px;
+  color: var(--text-dim, rgba(230, 232, 236, 0.6));
+  font-variant-numeric: tabular-nums;
+}
+
+.np-tl-dot {
+  width: 7px;
+  height: 7px;
+  margin-top: 4px;
+  border-radius: 50%;
+  background: var(--text-dim, rgba(230, 232, 236, 0.6));
+}
+
+.np-tl[data-kind='judicial'] .np-tl-dot {
+  background: #f59e0b;
+}
+
+.np-tl-label {
+  margin-bottom: 1px;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+/* cross-province pacts */
+
+.np-cross {
+  padding: 3px 0 3px 9px;
+  border-left: 2px solid rgba(245, 158, 11, 0.5);
+}
+
+.np-cross-head {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.np-cross-region {
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.np-cross-measure {
+  font-size: 11px;
+  color: var(--text-dim, rgba(230, 232, 236, 0.72));
+}
+
+.np-cross-data {
+  font-size: 11px;
+  color: #f8d59a;
+  font-variant-numeric: tabular-nums;
+}
