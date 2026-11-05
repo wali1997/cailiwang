@@ -1,0 +1,1259 @@
+{
+  "metrics": {
+    "marriage_count": {
+      "unit": "万对",
+      "caliber": "民政部《民政事业发展统计公报》；结婚率 = 当年结婚登记对数 ÷ 当年平均总人口 × 1000‰",
+      "sourceName": "民政部",
+      "sourceUrl": "https://www.mca.gov.cn"
+    },
+    "marriage_rate": {
+      "unit": "‰",
+      "caliber": "民政部《民政事业发展统计公报》；结婚率 = 当年结婚登记对数 ÷ 当年平均总人口 × 1000‰",
+      "sourceName": "民政部",
+      "sourceUrl": "https://www.mca.gov.cn"
+    },
+    "divorce_registry": {
+      "unit": "万对",
+      "caliber": "民政部《民政事业发展统计公报》；离婚率为当年离婚合计 ÷ 当年平均总人口 × 1000‰",
+      "sourceName": "民政部",
+      "sourceUrl": "https://www.mca.gov.cn"
+    },
+    "divorce_court": {
+      "unit": "万对",
+      "caliber": "民政部《民政事业发展统计公报》；离婚率为当年离婚合计 ÷ 当年平均总人口 × 1000‰",
+      "sourceName": "民政部",
+      "sourceUrl": "https://www.mca.gov.cn"
+    },
+    "divorce_total": {
+      "unit": "万对",
+      "caliber": "民政部《民政事业发展统计公报》；离婚率为当年离婚合计 ÷ 当年平均总人口 × 1000‰；合计 = 民政部门登记离婚 + 法院判决、调解离婚",
+      "sourceName": "民政部",
+      "sourceUrl": "https://www.mca.gov.cn"
+    },
+    "divorce_rate": {
+      "unit": "‰",
+      "caliber": "民政部《民政事业发展统计公报》；离婚率为当年离婚合计 ÷ 当年平均总人口 × 1000‰",
+      "sourceName": "民政部",
+      "sourceUrl": "https://www.mca.gov.cn"
+    },
+    "birth_count": {
+      "unit": "万人",
+      "caliber": "国家统计局《国民经济和社会发展统计公报》",
+      "sourceName": "国家统计局",
+      "sourceUrl": "https://www.stats.gov.cn"
+    },
+    "birth_rate": {
+      "unit": "‰",
+      "caliber": "国家统计局《中国统计年鉴》人口出生率；2011 年起为第七次全国人口普查后修订口径，与 2010 年及以前不完全可比",
+      "sourceName": "国家统计局",
+      "sourceUrl": "https://www.stats.gov.cn"
+    }
+  },
+  "points": [
+    {
+      "metric": "birth_count",
+      "period": 2021,
+      "value": 1062
+    },
+    {
+      "metric": "birth_count",
+      "period": 2022,
+      "value": 956
+    },
+    {
+      "metric": "birth_count",
+      "period": 2023,
+      "value": 902
+    },
+    {
+      "metric": "birth_count",
+      "period": 2024,
+      "value": 954
+    },
+    {
+      "metric": "birth_count",
+      "period": 2025,
+      "value": 792
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1978,
+      "value": 18.25
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1979,
+      "value": 17.82
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1980,
+      "value": 18.21
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1981,
+      "value": 20.91
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1982,
+      "value": 22.28
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1983,
+      "value": 20.19
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1984,
+      "value": 19.9
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1985,
+      "value": 21.04
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1986,
+      "value": 22.43
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1987,
+      "value": 23.33
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1988,
+      "value": 22.37
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1989,
+      "value": 21.58
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1990,
+      "value": 21.06
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1991,
+      "value": 19.68
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1992,
+      "value": 18.24
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1993,
+      "value": 18.09
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1994,
+      "value": 17.7
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1995,
+      "value": 17.12
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1996,
+      "value": 16.98
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1997,
+      "value": 16.57
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1998,
+      "value": 15.64
+    },
+    {
+      "metric": "birth_rate",
+      "period": 1999,
+      "value": 14.64
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2000,
+      "value": 14.03
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2001,
+      "value": 13.38
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2002,
+      "value": 12.86
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2003,
+      "value": 12.41
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2004,
+      "value": 12.29
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2005,
+      "value": 12.4
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2006,
+      "value": 12.09
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2007,
+      "value": 12.1
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2008,
+      "value": 12.14
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2009,
+      "value": 11.95
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2010,
+      "value": 11.9
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2011,
+      "value": 13.27
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2012,
+      "value": 14.57
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2013,
+      "value": 13.03
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2014,
+      "value": 13.83
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2015,
+      "value": 11.99
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2016,
+      "value": 13.57
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2017,
+      "value": 12.64
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2018,
+      "value": 10.86
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2019,
+      "value": 10.41
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2020,
+      "value": 8.52
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2021,
+      "value": 7.52
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2022,
+      "value": 6.77
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2023,
+      "value": 6.39
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2024,
+      "value": 6.77
+    },
+    {
+      "metric": "birth_rate",
+      "period": 2025,
+      "value": 5.63
+    },
+    {
+      "metric": "divorce_court",
+      "period": 1985,
+      "value": 26.2
+    },
+    {
+      "metric": "divorce_court",
+      "period": 1990,
+      "value": 49.9
+    },
+    {
+      "metric": "divorce_court",
+      "period": 2000,
+      "value": 72.4
+    },
+    {
+      "metric": "divorce_court",
+      "period": 2010,
+      "value": 66.8
+    },
+    {
+      "metric": "divorce_court",
+      "period": 2011,
+      "value": 66.7
+    },
+    {
+      "metric": "divorce_court",
+      "period": 2021,
+      "value": 69.8
+    },
+    {
+      "metric": "divorce_court",
+      "period": 2024,
+      "value": 89.1
+    },
+    {
+      "metric": "divorce_court",
+      "period": 2025,
+      "value": 119.4
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 1985,
+      "value": 0.44
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 1989,
+      "value": 0.68
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 1990,
+      "value": 0.69
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 1991,
+      "value": 0.72
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 1992,
+      "value": 0.74
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 1993,
+      "value": 0.77
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 1994,
+      "value": 0.82
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 1995,
+      "value": 0.88
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 1996,
+      "value": 0.93
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 1997,
+      "value": 0.97
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 1998,
+      "value": 0.96
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 1999,
+      "value": 0.96
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2000,
+      "value": 0.96
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2001,
+      "value": 0.98
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2002,
+      "value": 0.9
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2003,
+      "value": 1.05
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2004,
+      "value": 1.28
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2005,
+      "value": 1.37
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2006,
+      "value": 1.46
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2007,
+      "value": 1.59
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2008,
+      "value": 1.71
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2009,
+      "value": 1.85
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2010,
+      "value": 2
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2011,
+      "value": 2.13
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2012,
+      "value": 2.29
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2013,
+      "value": 2.57
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2014,
+      "value": 2.67
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2015,
+      "value": 2.79
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2016,
+      "value": 3.02
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2017,
+      "value": 3.15
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2018,
+      "value": 3.2
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2019,
+      "value": 3.36
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2020,
+      "value": 3.09
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2021,
+      "value": 2
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2022,
+      "value": 2.04
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2023,
+      "value": 2.56
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2024,
+      "value": 2.5
+    },
+    {
+      "metric": "divorce_rate",
+      "period": 2025,
+      "value": 2.8
+    },
+    {
+      "metric": "divorce_registry",
+      "period": 1985,
+      "value": 19.6
+    },
+    {
+      "metric": "divorce_registry",
+      "period": 1990,
+      "value": 30.1
+    },
+    {
+      "metric": "divorce_registry",
+      "period": 2000,
+      "value": 48.9
+    },
+    {
+      "metric": "divorce_registry",
+      "period": 2010,
+      "value": 201
+    },
+    {
+      "metric": "divorce_registry",
+      "period": 2011,
+      "value": 220.7
+    },
+    {
+      "metric": "divorce_registry",
+      "period": 2021,
+      "value": 214.1
+    },
+    {
+      "metric": "divorce_registry",
+      "period": 2024,
+      "value": 262.2
+    },
+    {
+      "metric": "divorce_registry",
+      "period": 2025,
+      "value": 274.4
+    },
+    {
+      "metric": "divorce_total",
+      "period": 1985,
+      "value": 45.8
+    },
+    {
+      "metric": "divorce_total",
+      "period": 1989,
+      "value": 75.3
+    },
+    {
+      "metric": "divorce_total",
+      "period": 1990,
+      "value": 80
+    },
+    {
+      "metric": "divorce_total",
+      "period": 1991,
+      "value": 82.9
+    },
+    {
+      "metric": "divorce_total",
+      "period": 1992,
+      "value": 85
+    },
+    {
+      "metric": "divorce_total",
+      "period": 1993,
+      "value": 90.9
+    },
+    {
+      "metric": "divorce_total",
+      "period": 1994,
+      "value": 98.1
+    },
+    {
+      "metric": "divorce_total",
+      "period": 1995,
+      "value": 105.5
+    },
+    {
+      "metric": "divorce_total",
+      "period": 1996,
+      "value": 113.2
+    },
+    {
+      "metric": "divorce_total",
+      "period": 1997,
+      "value": 119.8
+    },
+    {
+      "metric": "divorce_total",
+      "period": 1998,
+      "value": 119
+    },
+    {
+      "metric": "divorce_total",
+      "period": 1999,
+      "value": 120.2
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2000,
+      "value": 121.3
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2001,
+      "value": 125
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2002,
+      "value": 117.7
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2003,
+      "value": 133.1
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2004,
+      "value": 166.5
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2005,
+      "value": 178.5
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2006,
+      "value": 189.3
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2007,
+      "value": 209.8
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2008,
+      "value": 226.9
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2009,
+      "value": 246.8
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2010,
+      "value": 267.8
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2011,
+      "value": 287.4
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2012,
+      "value": 310.38
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2013,
+      "value": 350.01
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2014,
+      "value": 363.68
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2015,
+      "value": 384.14
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2016,
+      "value": 415.82
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2017,
+      "value": 437.4
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2018,
+      "value": 446.08
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2019,
+      "value": 470.06
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2020,
+      "value": 433.9
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2021,
+      "value": 283.9
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2022,
+      "value": 287.92
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2023,
+      "value": 360.53
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2024,
+      "value": 351.3
+    },
+    {
+      "metric": "divorce_total",
+      "period": 2025,
+      "value": 393.7
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1978,
+      "value": 597.8
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1979,
+      "value": 637.1
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1980,
+      "value": 720.9
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1981,
+      "value": 1041.7
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1982,
+      "value": 836.9
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1983,
+      "value": 765.4
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1984,
+      "value": 784.8
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1985,
+      "value": 831.3
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1986,
+      "value": 884
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1987,
+      "value": 926.7
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1988,
+      "value": 899.2
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1989,
+      "value": 937.2
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1990,
+      "value": 951.1
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1991,
+      "value": 953.6
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1992,
+      "value": 957.5
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1993,
+      "value": 915.4
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1994,
+      "value": 932.4
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1995,
+      "value": 934.1
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1996,
+      "value": 938.7
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1997,
+      "value": 914.1
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1998,
+      "value": 891.7
+    },
+    {
+      "metric": "marriage_count",
+      "period": 1999,
+      "value": 885.3
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2000,
+      "value": 848.5
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2001,
+      "value": 805
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2002,
+      "value": 786
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2003,
+      "value": 811.4
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2004,
+      "value": 867.2
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2005,
+      "value": 823.1
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2006,
+      "value": 945
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2007,
+      "value": 991.4
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2008,
+      "value": 1098.3
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2009,
+      "value": 1212.4
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2010,
+      "value": 1241
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2011,
+      "value": 1302.36
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2012,
+      "value": 1323.59
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2013,
+      "value": 1346.93
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2014,
+      "value": 1306.7
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2015,
+      "value": 1224.7
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2016,
+      "value": 1142.8
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2017,
+      "value": 1063.1
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2018,
+      "value": 1013.9
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2019,
+      "value": 927.3
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2020,
+      "value": 814.3
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2021,
+      "value": 764.3
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2022,
+      "value": 683.5
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2023,
+      "value": 768.2
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2024,
+      "value": 610.56
+    },
+    {
+      "metric": "marriage_count",
+      "period": 2025,
+      "value": 676.5
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1978,
+      "value": 6.2
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1979,
+      "value": 6.7
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1980,
+      "value": 7.3
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1981,
+      "value": 10.4
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1982,
+      "value": 8.25
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1983,
+      "value": 7.45
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1984,
+      "value": 7.5
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1985,
+      "value": 7.85
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1986,
+      "value": 8.2
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1987,
+      "value": 8.6
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1988,
+      "value": 8.3
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1989,
+      "value": 8.4
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1990,
+      "value": 8.2
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1991,
+      "value": 8.25
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1992,
+      "value": 8.25
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1993,
+      "value": 7.75
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1994,
+      "value": 7.8
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1995,
+      "value": 7.7
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1996,
+      "value": 7.65
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1997,
+      "value": 7.35
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1998,
+      "value": 7.2
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 1999,
+      "value": 7.05
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2000,
+      "value": 6.7
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2001,
+      "value": 6.3
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2002,
+      "value": 6.1
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2003,
+      "value": 6.3
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2004,
+      "value": 6.65
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2005,
+      "value": 6.3
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2006,
+      "value": 7.2
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2007,
+      "value": 7.5
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2008,
+      "value": 8.3
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2009,
+      "value": 9.1
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2010,
+      "value": 9.3
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2011,
+      "value": 9.7
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2012,
+      "value": 9.8
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2013,
+      "value": 9.9
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2014,
+      "value": 9.6
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2015,
+      "value": 9
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2016,
+      "value": 8.3
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2017,
+      "value": 7.7
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2018,
+      "value": 7.3
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2019,
+      "value": 6.6
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2020,
+      "value": 5.8
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2021,
+      "value": 5.4
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2022,
+      "value": 4.8
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2023,
+      "value": 5.4
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2024,
+      "value": 4.3
+    },
+    {
+      "metric": "marriage_rate",
+      "period": 2025,
+      "value": 4.8
+    }
+  ]
+}

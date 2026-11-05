@@ -1,0 +1,274 @@
+{
+  "groups": [
+    {
+      "key": "field",
+      "name": "地区",
+      "blurb": "按省份看各地的彩礼行情、嫁妆习惯与风俗变化。"
+    },
+    {
+      "key": "genre",
+      "name": "议题",
+      "blurb": "按话题看彩礼、嫁妆、婚俗改革与婚礼消费。"
+    }
+  ],
+  "topics": [
+    {
+      "slug": "beijing",
+      "name": "北京市",
+      "group": "field",
+      "definition": "北京地区的婚俗、彩礼与婚礼消费，以及市级政策与通报。"
+    },
+    {
+      "slug": "tianjin",
+      "name": "天津市",
+      "group": "field",
+      "definition": "天津地区的婚俗、彩礼与婚礼消费，以及市级政策与通报。"
+    },
+    {
+      "slug": "hebei",
+      "name": "河北省",
+      "group": "field",
+      "definition": "河北各地的彩礼行情、婚俗习惯与整治高价彩礼的地方做法。"
+    },
+    {
+      "slug": "shanxi",
+      "name": "山西省",
+      "group": "field",
+      "definition": "山西各地的彩礼行情、婚俗习惯与地方婚俗改革试点。"
+    },
+    {
+      "slug": "neimenggu",
+      "name": "内蒙古自治区",
+      "group": "field",
+      "definition": "内蒙古各地的婚俗差异、牧区与农区彩礼差别。"
+    },
+    {
+      "slug": "liaoning",
+      "name": "辽宁省",
+      "group": "field",
+      "definition": "辽宁各地的彩礼行情、婚俗习惯与地方政策。"
+    },
+    {
+      "slug": "jilin",
+      "name": "吉林省",
+      "group": "field",
+      "definition": "吉林各地的彩礼行情、婚俗习惯与地方政策。"
+    },
+    {
+      "slug": "heilongjiang",
+      "name": "黑龙江省",
+      "group": "field",
+      "definition": "黑龙江各地的彩礼行情、婚俗习惯与地方政策。"
+    },
+    {
+      "slug": "shanghai",
+      "name": "上海市",
+      "group": "field",
+      "definition": "上海的婚姻登记、婚恋观念与婚庆消费，含离婚登记数据。"
+    },
+    {
+      "slug": "jiangsu",
+      "name": "江苏省",
+      "group": "field",
+      "definition": "江苏各地的彩礼行情、婚俗差异与婚俗改革实验区做法。"
+    },
+    {
+      "slug": "zhejiang",
+      "name": "浙江省",
+      "group": "field",
+      "definition": "浙江各地的婚俗、婚庆消费与地方移风易俗实践。"
+    },
+    {
+      "slug": "anhui",
+      "name": "安徽省",
+      "group": "field",
+      "definition": "安徽各地的彩礼行情、婚俗习惯与地方整治做法。"
+    },
+    {
+      "slug": "fujian",
+      "name": "福建省",
+      "group": "field",
+      "definition": "福建各地的彩礼与嫁妆习惯，含闽南、闽东差异。"
+    },
+    {
+      "slug": "jiangxi",
+      "name": "江西省",
+      "group": "field",
+      "definition": "江西各地的彩礼行情与整治高价彩礼的地方政策。"
+    },
+    {
+      "slug": "shandong",
+      "name": "山东省",
+      "group": "field",
+      "definition": "山东各地的彩礼行情、婚俗习惯与地方移风易俗实践。"
+    },
+    {
+      "slug": "henan",
+      "name": "河南省",
+      "group": "field",
+      "definition": "河南各地的彩礼行情、婚俗习惯与婚俗改革试点。"
+    },
+    {
+      "slug": "hubei",
+      "name": "湖北省",
+      "group": "field",
+      "definition": "湖北各地的彩礼行情、婚俗习惯与地方政策。"
+    },
+    {
+      "slug": "hunan",
+      "name": "湖南省",
+      "group": "field",
+      "definition": "湖南各地的彩礼行情、婚俗习惯与地方政策。"
+    },
+    {
+      "slug": "guangdong",
+      "name": "广东省",
+      "group": "field",
+      "definition": "广东各地的彩礼与嫁妆习惯，含珠三角与粤东西北差异。"
+    },
+    {
+      "slug": "guangxi",
+      "name": "广西壮族自治区",
+      "group": "field",
+      "definition": "广西各地的彩礼行情、民族婚俗与地方政策。"
+    },
+    {
+      "slug": "hainan",
+      "name": "海南省",
+      "group": "field",
+      "definition": "海南各地的婚俗习惯、彩礼行情与地方政策。"
+    },
+    {
+      "slug": "chongqing",
+      "name": "重庆市",
+      "group": "field",
+      "definition": "重庆各地的彩礼行情、婚俗习惯与地方政策。"
+    },
+    {
+      "slug": "sichuan",
+      "name": "四川省",
+      "group": "field",
+      "definition": "四川各地的彩礼行情、婚俗习惯与地方治理做法。"
+    },
+    {
+      "slug": "guizhou",
+      "name": "贵州省",
+      "group": "field",
+      "definition": "贵州各地的彩礼行情、民族婚俗与地方整治做法。"
+    },
+    {
+      "slug": "yunnan",
+      "name": "云南省",
+      "group": "field",
+      "definition": "云南各地的彩礼行情、民族婚俗与地方政策。"
+    },
+    {
+      "slug": "xizang",
+      "name": "西藏自治区",
+      "group": "field",
+      "definition": "西藏各地的婚俗习惯、彩礼情况与地方政策。"
+    },
+    {
+      "slug": "shaanxi",
+      "name": "陕西省",
+      "group": "field",
+      "definition": "陕西各地的彩礼行情、婚俗习惯与地方政策。"
+    },
+    {
+      "slug": "gansu",
+      "name": "甘肃省",
+      "group": "field",
+      "definition": "甘肃各地的彩礼行情、婚俗习惯与地方整治做法。"
+    },
+    {
+      "slug": "qinghai",
+      "name": "青海省",
+      "group": "field",
+      "definition": "青海各地的彩礼行情、民族婚俗与地方政策。"
+    },
+    {
+      "slug": "ningxia",
+      "name": "宁夏回族自治区",
+      "group": "field",
+      "definition": "宁夏各地的彩礼行情、婚俗习惯与地方政策。"
+    },
+    {
+      "slug": "xinjiang",
+      "name": "新疆维吾尔自治区",
+      "group": "field",
+      "definition": "新疆各地的婚俗习惯、彩礼情况与地方政策。"
+    },
+    {
+      "slug": "xianggang",
+      "name": "香港特别行政区",
+      "group": "field",
+      "definition": "香港的婚姻登记制度与婚俗变化。"
+    },
+    {
+      "slug": "aomen",
+      "name": "澳门特别行政区",
+      "group": "field",
+      "definition": "澳门的婚姻登记制度与婚俗变化。"
+    },
+    {
+      "slug": "taiwan",
+      "name": "台湾省",
+      "group": "field",
+      "definition": "台湾地区的婚姻习俗与相关社会变化。"
+    },
+    {
+      "slug": "gaoe-caili",
+      "name": "高额彩礼",
+      "group": "genre",
+      "definition": "高额彩礼的数额、成因、治理与地方差异。"
+    },
+    {
+      "slug": "caili-fanhuai",
+      "name": "彩礼返还纠纷",
+      "group": "genre",
+      "definition": "涉彩礼返还的诉讼、裁判规则与典型案例。"
+    },
+    {
+      "slug": "hunsu-gaige",
+      "name": "婚俗改革实验区",
+      "group": "genre",
+      "definition": "民政部婚俗改革实验区的名单、做法与成效。"
+    },
+    {
+      "slug": "sanjin-wujin",
+      "name": "三金五金",
+      "group": "genre",
+      "definition": "三金、五金等金饰要求及其金额变化。"
+    },
+    {
+      "slug": "fujia-liJin",
+      "name": "附加礼金名目",
+      "group": "genre",
+      "definition": "改口费、上下车礼、开门封、谢媒钱等名目。"
+    },
+    {
+      "slug": "hunjia-zhufang",
+      "name": "婚房与婚宴",
+      "group": "genre",
+      "definition": "婚房要求、婚宴规格与婚礼总开销。"
+    },
+    {
+      "slug": "lihun-lengjingqi",
+      "name": "离婚冷静期",
+      "group": "genre",
+      "definition": "离婚冷静期的实施情况与争议。"
+    },
+    {
+      "slug": "quanguo-tongban",
+      "name": "婚姻登记全国通办",
+      "group": "genre",
+      "definition": "婚姻登记跨省通办的政策与办理情况。"
+    },
+    {
+      "slug": "nongcun-hunlian",
+      "name": "农村婚恋",
+      "group": "genre",
+      "definition": "农村婚配困难、跨省婚姻与婚介生态。"
+    }
+  ]
+}
