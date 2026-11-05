@@ -1,0 +1,66 @@
+{
+  "variable": "EA006",
+  "variable_title": "Transactions at marriage: prevailing type",
+  "societies_total": 1291,
+  "societies_valid": 1272,
+  "distribution": [
+    {
+      "code": "1",
+      "label": "聘礼（彩礼）",
+      "count": 657,
+      "share": 51.65,
+      "color": "#D85A30"
+    },
+    {
+      "code": "6",
+      "label": "无实质财物",
+      "count": 275,
+      "share": 21.62,
+      "color": "#B4B2A9"
+    },
+    {
+      "code": "2",
+      "label": "新郎服劳役",
+      "count": 125,
+      "share": 9.83,
+      "color": "#EF9F27"
+    },
+    {
+      "code": "3",
+      "label": "象征性聘礼",
+      "count": 68,
+      "share": 5.35,
+      "color": "#97C459"
+    },
+    {
+      "code": "4",
+      "label": "双方礼物互换",
+      "count": 65,
+      "share": 5.11,
+      "color": "#5DCAA5"
+    },
+    {
+      "code": "7",
+      "label": "嫁妆",
+      "count": 43,
+      "share": 3.38,
+      "color": "#378ADD"
+    },
+    {
+      "code": "5",
+      "label": "换亲",
+      "count": 39,
+      "share": 3.07,
+      "color": "#7F77DD"
+    },
+    {
+      "code": "NA",
+      "label": "无记录",
+      "count": 19,
+      "share": 1.49,
+      "color": "#E5E3DC"
+    }
+  ],
+  "source": "D-PLACE / Ethnographic Atlas (Murdock 1962-1971; Gray 1999)",
+  "license": "CC-BY-4.0"
+}
